@@ -267,3 +267,29 @@
   .it-view-details{min-height:25px;padding:0 3px;font-size:clamp(7px,1.8vw,9px);gap:2px;border-radius:5px}
   .it-view-details svg{width:10px;height:10px}
 }
+
+/* Let the experience strip span the full mobile viewport */
+@media(max-width:680px){
+  #services>.wrap>.section-head+.metrics-banner{width:100vw;max-width:100vw;aspect-ratio:4.45 / 1;background:#0d315f}
+  #services>.wrap>.section-head+.metrics-banner img{width:100%;height:100%;transform:none;object-fit:cover;object-position:center 62%}
+}
+
+/* Use the whole viewport width for the experience strip on every screen */
+#services>.wrap>.section-head+.metrics-banner{width:100vw;max-width:100vw;background:#0d315f}
+#services>.wrap>.section-head+.metrics-banner img{width:100%;height:100%;transform:none;object-fit:cover;object-position:center 55%}
+@media(max-width:680px){#services>.wrap>.section-head+.metrics-banner{width:100vw;max-width:100vw;aspect-ratio:4.45 / 1}#services>.wrap>.section-head+.metrics-banner img{height:100%;object-position:center 55%}}
+
+/* Keep the full-width navy strip and make only the metric artwork smaller */
+#services>.wrap>.section-head+.metrics-banner{background:#0d315f}
+#services>.wrap>.section-head+.metrics-banner img{transform:scale(.85)}
+@media(max-width:680px){#services>.wrap>.section-head+.metrics-banner{width:100vw;max-width:100vw}#services>.wrap>.section-head+.metrics-banner img{transform:scale(.85)}}
+
+/* Native metric cards on the same navy background as the services heading */
+#services>.wrap>.section-head+.metrics-banner{aspect-ratio:auto;height:auto;min-height:0;padding:4px 24px 30px;background:#0d315f;overflow:visible}
+#services .metrics-cards{width:min(1160px,100%);margin:0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+#services .metrics-card{min-width:0;min-height:96px;display:flex;align-items:center;gap:14px;padding:14px 16px;border:1px solid #12bce1;border-radius:12px;background:transparent;color:#fff}
+#services .metrics-card>svg{width:30px;height:30px;flex:0 0 30px;color:#16c5eb}
+#services .metrics-card>div{min-width:0;display:flex;flex-direction:column;gap:2px}
+#services .metrics-card strong{font:800 28px/1 Manrope;color:#fff}
+#services .metrics-card span{font-size:13px;line-height:1.25;color:#e7f1fa}
+@media(max-width:680px){#services>.wrap>.section-head+.metrics-banner{width:100vw;max-width:100vw;padding:6px 10px 20px}#services .metrics-cards{grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}#services .metrics-card{min-height:70px;flex-direction:column;justify-content:center;gap:3px;padding:5px 3px;border-radius:8px;text-align:center}#services .metrics-card>svg{width:17px;height:17px;flex-basis:17px}#services .metrics-card>div{align-items:center;gap:1px}#services .metrics-card strong{font-size:13px}#services .metrics-card span{font-size:clamp(6px,1.9vw,9px);line-height:1.15}}
