@@ -64,3 +64,163 @@
 .digital-detail{margin:16px 0 4px;padding:24px;border:1px solid #d8e8ee;border-radius:14px;background:#fff}@media(max-width:680px){.digital-detail{padding:17px 14px}}
 
 .header{background:#10182C;border-bottom:1px solid #23304b}.header .navlinks{gap:8px}.header .navlinks>a:not(.button){box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;width:124px;min-width:124px;height:40px;padding:0 10px;border:1px solid #ffffff25;border-radius:7px;background:transparent;color:#fff;font-size:12px;font-weight:700;white-space:nowrap}.header .navlinks>a:not(.button):hover{background:#17324b;border-color:#12A6B5;color:#fff;transform:translateY(-1px)}.header .navlinks>a[href="#map"]{background:#087eb3;border-color:#12A6B5;color:#fff}.header .navlinks>a[href="#map"]:hover{background:#0b91a0;border-color:#12A6B5}.header .navlinks>.button.small{box-sizing:border-box;width:124px;min-width:124px;height:40px;min-height:40px;padding:0 10px;gap:7px;border:1px solid #12A6B5;border-radius:7px;background:#087eb3;color:#fff;font-size:12px;white-space:nowrap;box-shadow:none}.header .navlinks>.button.small:hover{background:#0b91a0;transform:translateY(-1px)}.header .navlinks>.button.small svg{width:16px;height:16px;flex:0 0 16px}.header .menu{color:#fff}.header .menu svg{width:22px;height:22px}@media(max-width:900px){.header .navlinks{gap:6px}.header .navlinks>a:not(.button),.header .navlinks>.button.small{width:112px;min-width:112px}}@media(max-width:680px){.header .navlinks{gap:7px;background:#10182C}.header .navlinks>a:not(.button),.header .navlinks>.button.small{width:100%;min-width:0;height:42px;min-height:42px;padding:0 14px;font-size:13px}.header .navlinks>a:not(.button){justify-content:flex-start}.header .navlinks>a[href="#map"]{margin-top:0}.header .navlinks>.button.small{justify-content:center}}
+.it-service-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}.it-service-card{min-width:0;display:flex;flex-direction:column;overflow:hidden;border:1px solid #dce8ed;border-radius:16px;background:#fff;box-shadow:0 10px 28px #10263b10;transition:transform .2s,box-shadow .2s}.it-service-card:hover{transform:translateY(-4px);box-shadow:0 16px 34px #10263b18}.it-service-image{height:250px;padding:12px;background:#f7fbfc;display:grid;place-items:center}.it-service-image img{display:block;width:100%;height:100%;object-fit:contain}.it-service-content{display:flex;flex:1;flex-direction:column;padding:20px}.it-service-content h3{font:800 18px/1.35 Manrope,sans-serif;color:#101a32;margin:0 0 10px}.it-service-content p{font-size:14px;line-height:1.65;color:#637181;margin:0 0 18px}.it-view-details{margin-top:auto;min-height:44px;align-self:flex-start;padding:0 16px}.it-service-detail{padding:24px;border:1px solid #dce8ed;border-radius:18px;background:#fff;box-shadow:0 14px 34px #10263b10}.it-detail-top{display:grid;grid-template-columns:minmax(220px,330px) 1fr;gap:28px;align-items:center;margin:18px 0 26px}.it-detail-top>img{width:100%;height:270px;object-fit:contain;background:#f7fbfc;border-radius:12px}.it-detail-top h2{font-size:clamp(28px,4vw,42px);letter-spacing:-1.5px;color:#101a32;margin:12px 0}.it-detail-top p{color:#637181;font-size:16px;line-height:1.7}.it-detail-subtitle{font:800 21px Manrope;color:#101a32;margin:0 0 8px}
+@media(max-width:1050px){.it-service-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.it-service-image{height:230px}}
+@media(max-width:760px){.it-service-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.it-service-image{height:210px;padding:9px}.it-service-content{padding:15px}.it-service-content h3{font-size:16px}.it-service-content p{font-size:13px}.it-view-details{font-size:12px;padding:0 12px}.it-detail-top{grid-template-columns:1fr;gap:16px}.it-detail-top>img{height:230px}.it-service-detail{padding:18px}}
+@media(max-width:430px){.it-service-grid{grid-template-columns:1fr;gap:16px}.it-service-image{height:245px}.it-service-content{padding:18px}.it-service-content h3{font-size:18px}.it-service-content p{font-size:14px}.it-view-details{font-size:13px}.it-detail-top>img{height:210px}}
+.digital-book-now{display:flex;width:100%;min-height:62px;margin:26px 0 4px;border-radius:14px;background:#f5b51b!important;color:#101a32!important;border:2px solid #101a32;box-shadow:0 6px 0 #101a32!important;font-size:20px;letter-spacing:1px}.digital-book-now:hover{background:#ffcb3b!important;color:#101a32!important}.digital-service-card .it-service-content h3{color:#101a32}.digital-services-area{margin-top:0}
+@media(max-width:680px){.digital-book-now{min-height:56px;margin-top:20px;font-size:17px}}
+/* Heading and title sizing requested for both service card sections */
+.it-service-content h3{font-size:20px;line-height:1.35;min-height:54px;overflow-wrap:anywhere}.it-detail-top h2{font-size:clamp(24px,3vw,34px);line-height:1.25;letter-spacing:-.7px;margin:14px 0 14px;overflow-wrap:anywhere;text-wrap:balance}.it-service-detail{padding:clamp(20px,3vw,34px)}.it-service-detail .detail-back{margin-bottom:8px}.it-detail-top{margin-top:12px;gap:clamp(20px,3vw,36px)}
+@media(max-width:680px){.it-service-content h3{font-size:20px;min-height:0}.it-detail-top h2{font-size:26px;line-height:1.3}.it-service-detail{padding:18px 15px}}
+/* Digital service cards inherit the shared IT card image, text and button sizing. */
+.digital-service-card .it-service-content h3{color:#101a32}
+.digital-services-area{margin-top:0}
+.it-services-heading{text-align:center;max-width:850px;margin:0 auto 30px}.it-services-heading .eyebrow{justify-content:center}.it-services-heading h2{font-size:clamp(29px,4vw,42px);letter-spacing:-1.5px;color:#101a32;margin:12px 0}.it-services-heading p{color:#637181;line-height:1.7;font-size:16px;margin:0}@media(max-width:680px){.it-services-heading{margin-bottom:22px}.it-services-heading h2{font-size:clamp(24px,6vw,32px)}.it-services-heading p{font-size:14px}}
+
+.service-section-banner{width:100%;background:#fff;overflow:hidden}
+.service-section-banner img{max-width:1910px}
+
+
+.service-expand{display:flex;margin:18px auto 0;min-height:42px;padding:0 22px}
+
+
+/* Shared service card color for IT and Digital sections */
+.it-service-card{background:#FDE184;background:linear-gradient(135deg,#FDE48A 0%,#FCDD7A 100%)}
+.it-service-card:hover{background:#FDE184;background:linear-gradient(135deg,#FDE48A 0%,#FCDD7A 100%)}
+.it-service-card .it-service-content h3,.it-service-card .it-service-content p{color:#0F1738}
+
+/* Solid full-card color; keep image and body surfaces transparent. */
+.it-service-card,
+.it-service-card:hover{
+  background:#FDE184 !important;
+  overflow:hidden;
+}
+.it-service-card::before,
+.it-service-card::after,
+.it-service-card:hover::before,
+.it-service-card:hover::after{
+  content:none !important;
+  display:none !important;
+}
+.it-service-card .it-service-image,
+.it-service-card .it-service-content,
+.it-service-card .it-service-image img{
+  background:transparent !important;
+}
+.it-service-card .it-service-image{
+  box-sizing:border-box;
+  height:auto;
+  padding:14px;
+}
+.it-service-card .it-service-image img{
+  display:block;
+  width:100%;
+  height:auto;
+  aspect-ratio:1 / 1;
+  object-fit:contain;
+  border-radius:12px;
+}
+.it-service-card .it-service-content h3,
+.it-service-card .it-service-content p{
+  color:#0F1738;
+}
+
+/* Clean white navigation */
+.header{background:#fff;border-bottom:1px solid #E5E7EB}
+.header .navlinks{gap:24px}
+.header .navlinks>a:not([href="#map"]):not(.button){position:relative;box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;width:auto;min-width:0;height:auto;padding:10px 0;border:0;border-radius:0;background:transparent;color:#0B1437;font-size:14px;font-weight:500;white-space:nowrap;transform:none}
+.header .navlinks>a:not([href="#map"]):not(.button)::after{content:"";position:absolute;left:0;right:0;bottom:3px;height:2px;background:linear-gradient(90deg,#0B5ED7,#5CC52E);transform:scaleX(0);transform-origin:left;transition:transform .18s ease}
+.header .navlinks>a:not([href="#map"]):not(.button):hover,.header .navlinks>a:not([href="#map"]):not(.button):focus-visible,.header .navlinks>a:not([href="#map"]):not(.button):active,.header .navlinks>a[aria-current="page"]{background:transparent;border:0;color:#0B5ED7;transform:none}
+.header .navlinks>a:not([href="#map"]):not(.button):hover::after,.header .navlinks>a:not([href="#map"]):not(.button):focus-visible::after,.header .navlinks>a:not([href="#map"]):not(.button):active::after,.header .navlinks>a[aria-current="page"]::after{transform:scaleX(1)}
+.header .navlinks>a[href="#map"]{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;width:auto;min-width:0;height:40px;padding:0 16px;border:0;border-radius:8px;background:#087EB0;color:#fff;font-size:13px;font-weight:600;white-space:nowrap;transform:none}
+.header .navlinks>a[href="#map"]:hover{background:#087EB0;color:#fff;transform:none}
+.header .navlinks>.button.small{box-sizing:border-box;width:auto;min-width:0;height:40px;min-height:40px;padding:0 16px;gap:8px;border:0;border-radius:8px;background:#087EB0;color:#fff;font-size:13px;font-weight:600;white-space:nowrap;box-shadow:none;transform:none}
+.header .navlinks>.button.small:hover{background:#087EB0;color:#fff;transform:none}
+.header .menu{color:#0B1437}
+@media(max-width:900px){.header .navlinks{gap:16px}.header .navlinks>a:not([href="#map"]):not(.button){width:auto;min-width:0;padding:10px 0}.header .navlinks>a[href="#map"],.header .navlinks>.button.small{width:auto;min-width:0;padding:0 12px}}
+@media(max-width:680px){.header .navlinks,.header .navlinks.show{left:0;right:0;width:100%;max-width:100vw;gap:0;padding:12px 18px;background:#fff!important;border:0;border-bottom:1px solid #E5E7EB;box-shadow:0 15px 20px #101a3214;overflow-x:hidden;align-items:stretch}.header .navlinks>a:not([href="#map"]):not(.button){width:100%;min-width:0;height:auto;min-height:42px;padding:12px 4px;justify-content:flex-start;border:0;border-radius:0;background:transparent;color:#0B1437;font-size:14px;font-weight:500}.header .navlinks>a:not([href="#map"]):not(.button)::after{bottom:4px;right:auto;width:42px}.header .navlinks>a:not([href="#map"]):not(.button):hover,.header .navlinks>a:not([href="#map"]):not(.button):focus-visible,.header .navlinks>a:not([href="#map"]):not(.button):active,.header .navlinks>a[aria-current="page"]{color:#0B5ED7}.header .navlinks>a[href="#map"]{width:100%;min-width:0;height:42px;min-height:42px;margin-top:10px;padding:0 14px;justify-content:center;border-radius:8px;background:#087EB0;color:#fff}.header .navlinks>.button.small{width:100%;min-width:0;height:42px;min-height:42px;margin-top:10px;padding:0 14px;justify-content:center;border-radius:8px;background:#087EB0;color:#fff}.header .menu{color:#0B1437}}
+
+/* Larger navbar logo on the white header strip */
+.header .brand img{width:230px;height:60px;object-fit:contain;object-position:left center;background:#fff}
+@media(max-width:680px){.header .brand img{width:200px;height:55px}}
+
+/* Full width metrics strip, flush with the dark section above */
+#services .metrics-banner{position:relative;left:50%;transform:translateX(-50%);width:100vw;max-width:none;margin:-94px 0 32px;border-radius:0;background:#0d315f}
+#services .metrics-banner img{width:100%;height:100%;object-fit:cover;object-position:center}
+@media(max-width:680px){#services .metrics-banner{height:auto;aspect-ratio:auto;margin-top:-65px;border-radius:0}#services .metrics-banner img{height:auto;object-fit:contain}}
+
+/* Reduce the metric artwork within its unchanged full-width strip */
+#services .metrics-banner{background:#0d315f}
+#services .metrics-banner img{transform:scale(.86)}
+
+/* Place services intro directly above the metrics cards on the same navy field */
+#services>.wrap>.section-head{position:relative;left:50%;width:100vw;max-width:none;transform:translateX(-50%);margin:-94px 0 0;padding:32px max(24px,calc((100vw - 1160px)/2)) 24px;background:#0d315f;color:#fff;align-items:end}
+#services>.wrap>.section-head .eyebrow{color:#d7e9f6}
+#services>.wrap>.section-head h2{color:#fff}
+#services>.wrap>.section-head h2 em{color:#8fd8e4}
+#services>.wrap>.section-head>p{color:#d1e0ee}
+#services>.wrap>.section-head+.metrics-banner{position:relative;left:50%;transform:translateX(-50%);width:100vw;max-width:none;margin:0 0 32px;border-radius:0;background:#0d315f}
+#services>.wrap>.section-head+.metrics-banner img{width:100%;height:100%;object-fit:cover;object-position:center;transform:scale(.86)}
+@media(max-width:680px){#services>.wrap>.section-head{margin-top:-65px;padding:26px 18px 18px;display:block}#services>.wrap>.section-head>p{margin:12px 0 0}#services>.wrap>.section-head+.metrics-banner{height:auto;aspect-ratio:auto;margin-bottom:24px;border-radius:0}#services>.wrap>.section-head+.metrics-banner img{height:auto;object-fit:contain}}
+
+/* Blend the network solutions artwork into the dark infrastructure section */
+#offers .network-art{background:transparent;border:0;box-shadow:none}
+#offers .network-art-label{background:#0d315f;color:#fff;border-color:#2b5f86;box-shadow:0 8px 22px #061b3333}
+#offers .network-art-label svg{color:#20c7d8}
+
+/* Fill the complete Network Solutions card with its PNG artwork */
+#offers .network-art{position:relative;overflow:hidden;padding:0;border-radius:14px;background:#0d315f}
+#offers .network-art .offer-art-image{position:absolute;inset:0;width:100%;height:100%;max-height:none;object-fit:cover;object-position:center;border-radius:inherit}
+#offers .network-art .network-art-label{z-index:1;right:18px;top:18px}
+@media(max-width:680px){#offers .network-art{min-height:230px;padding:0}#offers .network-art .network-art-label{right:10px;top:10px}}
+
+/* Show the entire Network Solutions PNG inside its white card */
+#offers .network-art{position:relative;overflow:hidden;padding:18px;border-radius:14px;background:#fff;border:1px solid #e4eaeb;box-shadow:0 25px 45px #112f401b}
+#offers .network-art .offer-art-image{position:relative;inset:auto;display:block;width:100%;height:100%;max-height:280px;object-fit:contain;object-position:center;border-radius:0}
+#offers .network-art .network-art-label{z-index:1;right:18px;top:18px;background:#fff;color:#101a32;border-color:#dce7ec;box-shadow:0 8px 22px #10263b18}
+#offers .network-art .network-art-label svg{color:#079eac}
+@media(max-width:680px){#offers .network-art{min-height:230px;padding:14px}#offers .network-art .offer-art-image{max-height:200px}#offers .network-art .network-art-label{right:10px;top:10px}}
+
+/* Remove the white panel and fit the complete artwork edge to edge */
+#offers .network-art{position:relative;overflow:hidden;min-height:0;aspect-ratio:2172 / 724;padding:0;border:0;border-radius:14px;background:transparent;box-shadow:none}
+#offers .network-art .offer-art-image{position:absolute;inset:0;display:block;width:100%;height:100%;max-height:none;object-fit:contain;object-position:center;border-radius:inherit}
+#offers .network-art .network-art-label{z-index:1;right:18px;top:18px;background:#0d315f;color:#fff;border-color:#2b5f86;box-shadow:0 8px 22px #061b3333}
+#offers .network-art .network-art-label svg{color:#20c7d8}
+@media(max-width:680px){#offers .network-art{min-height:0;aspect-ratio:2172 / 724;padding:0}#offers .network-art .network-art-label{right:10px;top:10px}}
+
+/* Remove the visible card framing and match the artwork's native aspect ratio */
+#offers .network-art{aspect-ratio:1536 / 663;border-radius:0;background:transparent}
+#offers .network-art .offer-art-image{object-fit:cover;border-radius:0}
+@media(max-width:680px){#offers .network-art{aspect-ratio:1536 / 663}}
+
+/* Keep cards and their artwork within phone widths */
+@media(max-width:680px){
+  html,body{max-width:100%;overflow-x:clip}
+  .wrap{width:calc(100% - 32px);max-width:520px}
+  img{max-width:100%}
+  .hero-grid,.offer-grid,.service-grid,.it-service-grid,.mascot-banner{min-width:0;max-width:100%}
+  .offer-grid{grid-template-columns:minmax(0,1fr)}
+  .network-art{width:100%;max-width:100%;min-width:0}
+  .network-art img,.offer-art-image{max-width:100%}
+  .it-service-grid,.service-grid{grid-template-columns:minmax(0,1fr)}
+  .it-service-card,.digital-service-card,.service-card{width:100%;min-width:0;max-width:100%}
+  .it-service-image,.digital-service-image{max-width:100%;overflow:hidden}
+  .it-service-image img,.digital-service-image img{display:block;width:100%;max-width:100%;height:100%;object-fit:contain}
+  .service-section-banner{width:100%;max-width:100%;overflow:hidden}
+  .service-section-banner img{display:block;width:100%!important;max-width:100%;height:auto!important;margin-left:0!important}
+  .mascot-banner{flex-wrap:wrap}
+  .mascot-digital img{display:block;width:100%;max-width:100%;height:auto;max-height:220px;object-fit:contain}
+}
+
+.detail-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.detail-actions .detail-book{margin:0}
+.detail-email{min-height:48px;background:#fff;color:#087eb3;border:1px solid #087eb3;box-shadow:none;font-size:15px}
+.detail-email:hover{background:#f0f8fb;color:#086994}
+@media(max-width:680px){.detail-actions{display:grid;grid-template-columns:1fr;gap:10px}.detail-actions>.button{width:100%;min-height:46px}}
+.email-modal .booking-submit{display:flex;align-items:center;gap:9px}
+
+/* Improve CTA word spacing and match email icons to the WhatsApp icon color */
+.cta h2{letter-spacing:-.7px;word-spacing:.035em}
+.detail-email>svg:first-child,.email-modal .booking-submit>svg:first-child{color:#101a32;flex:0 0 auto}
+@media(max-width:680px){.cta h2{letter-spacing:-.45px;word-spacing:.025em}}
