@@ -457,5 +457,5 @@
 .hero{background-size:auto 100%!important;background-position:right center!important}
 
 @media(max-width:680px){
-  .hero{background-size:100% auto!important;background-position:center bottom!important;background-repeat:no-repeat!important}
+  .hero{background-size:100% auto!important;background-position:right center!important;background-repeat:no-repeat!important}
 }
