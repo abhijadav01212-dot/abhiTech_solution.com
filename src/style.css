@@ -464,3 +464,19 @@
 @media(max-width:680px){.website-book-video{margin-top:12px;border-radius:10px}}
 
 #offers .network-art video.offer-art-image{position:absolute;inset:0;display:block;width:100%;height:100%;max-width:none;max-height:none;object-fit:cover;object-position:center;border-radius:inherit}
+
+.website-book-video{height:min(500px,56.25vw);aspect-ratio:auto;object-fit:cover}
+.website-book-video::-webkit-media-controls{display:none!important}
+@media(max-width:680px){.website-book-video{height:min(500px,56.25vw)}}
+
+#offers .network-art{height:450px;aspect-ratio:auto}
+#offers .network-art video.offer-art-image{height:100%;width:100%}
+
+#offers .network-art{width:min(450px,100%);height:450px;margin-inline:auto}
+
+#offers .network-art{height:350px;aspect-ratio:auto}
+
+#offers .network-art video.offer-art-image{object-fit:contain!important;object-position:center!important}
+
+#offers .network-art{background:#0d315f!important}
+#offers .network-art video.offer-art-image{background:#0d315f!important}
