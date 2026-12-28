@@ -459,3 +459,6 @@
 @media(max-width:680px){
   .hero{background-size:100% auto!important;background-position:right center!important;background-repeat:no-repeat!important}
 }
+
+.website-book-video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;margin:16px auto 0;border-radius:12px;background:#050505}
+@media(max-width:680px){.website-book-video{margin-top:12px;border-radius:10px}}
